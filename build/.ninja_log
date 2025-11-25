@@ -1,0 +1,601 @@
+# ninja log v6
+23	8166	7854334640032949	build.ninja	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/xtensa/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_stdio/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_mspi/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_blockdev/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/bootloader/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esptool_py/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/partition_table/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_app_format/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_bootloader_format/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/app_update/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_partition/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/efuse/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_timg/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_timer/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_security/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_driver_gpio/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_pm/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/include/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/3rdparty/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/3rdparty/everest/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/3rdparty/p256-m/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/library/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/mbedtls/pkgconfig/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_wdt/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/bootloader_support/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_mm/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/spi_flash/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_usb_cdc_rom_console/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_i2c/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_lcd/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_mcpwm/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_jpeg/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_emac/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_pcnt/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/port/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/port/soc/esp32/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_common/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_rom/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_i2s/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/hal/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/log/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/heap/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/soc/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_dma/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hal_usb/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hw_support/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hw_support/port/esp32/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_hw_support/lowpower/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/freertos/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_libc/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_libc/src/port/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/pthread/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/cxx/cmake_install.cmake	de743958c492c538
+23	8166	7854334640032949	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/main/cmake_install.cmake	de743958c492c538
+81	113	7854334641746479	project_elf_src_esp32.c	c80935e0abc9b41c
+81	113	7854334641746479	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/project_elf_src_esp32.c	c80935e0abc9b41c
+62	154	7854334642215215	esp-idf/esp_system/ld/memory.ld	28642a62c31e7b66
+62	154	7854334642215215	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/ld/memory.ld	28642a62c31e7b66
+68	168	7854334642318968	esp-idf/esp_system/ld/sections.ld.in	d2d495210e05f5dc
+68	168	7854334642318968	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/ld/sections.ld.in	d2d495210e05f5dc
+73	750	7854334642058966	partition_table/partition-table.bin	9a32cec3d606cb3a
+73	750	7854334642058966	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/partition_table/partition-table.bin	9a32cec3d606cb3a
+179	757	7854334642516843	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_init.cpp.obj	86c1b0f9d9c77aa8
+239	782	7854334643012581	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/heap.c.obj	f7bd398dcca3ecc0
+225	806	7854334642972588	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/abort.c.obj	a7094e44be977d49
+168	858	7854334642405342	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_exception_stubs.cpp.obj	3fbadb89945f3d3f
+218	874	7854334642911351	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/init.c.obj	8c1f0f64c564d0d3
+198	1006	7854334642706921	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_local_storage.c.obj	e61a1087972714cb
+247	1014	7854334643169233	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/locks.c.obj	bf235bbca2c2916c
+191	1101	7854334642526852	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_cond_var.c.obj	41a04a0510b5b717
+212	1109	7854334642804980	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_semaphore.c.obj	8fc8635f00b49704
+205	1246	7854334642743068	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread_rwlock.c.obj	573807e8daa05b5d
+859	1278	7854334649312753	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/termios.c.obj	6d809ffa528ee00d
+759	1301	7854334648277673	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/pthread.c.obj	c8e84ae134868f35
+750	1337	7854334648121434	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/poll.c.obj	f6b4932239eb95cc
+782	1374	7854334648553969	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/random.c.obj	fea6041587c709af
+806	1396	7854334648794061	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/getentropy.c.obj	7f8307c70454710e
+185	1625	7854334642526852	esp-idf/pthread/CMakeFiles/__idf_pthread.dir/pthread.c.obj	a4ba975962190193
+1014	1664	7854334650808345	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/sysconf.c.obj	f63a2c635a707a2d
+1101	1766	7854334651735086	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/realpath.c.obj	723c87b5855e6c7c
+1109	1811	7854334651820869	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/scandir.c.obj	e2ee54a19cf569eb
+1337	1880	7854334654094090	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/flockfile.c.obj	96db7c08c3f5335e
+1374	1888	7854334654474083	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/reent_init.c.obj	a014d6e4ee0982c5
+874	1949	7854334649462736	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/stdatomic.c.obj	bcaea834e33292a3
+1246	1959	7854334653166668	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/syscalls.c.obj	3f6f8d3b3873c985
+1301	1972	7854334653744925	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/port/esp_time_impl.c.obj	29b6f26873b49880
+1279	1983	7854334653518819	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/reent_syscalls.c.obj	2092b2f6ef91d192
+1007	1997	7854334650652081	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/time.c.obj	b5cedb9b0ad67faa
+231	2005	7854334643012581	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/assert.c.obj	753417cbf74404e8
+1397	2160	7854334654694102	esp-idf/esp_libc/CMakeFiles/__idf_esp_libc.dir/src/newlib_init.c.obj	b75f20e6340b1ab0
+1625	2419	7854334656981865	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/heap_idf.c.obj	686dc48542e2a82
+2006	2515	7854334660783054	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/portasm.S.obj	ea92c9a04117cd00
+1766	2637	7854334658391864	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/port_common.c.obj	108a55fb273e148d
+2160	2672	7854334662333042	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/xtensa_init.c.obj	c4e21e59093a99ea
+1811	2743	7854334658841853	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/port_systick.c.obj	f6ffba635f54c64d
+1881	2757	7854334659534133	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/list.c.obj	6fe73d8757804e5b
+1972	2815	7854334660360943	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/event_groups.c.obj	e8278afc9ffb98f9
+1983	2859	7854334660563688	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/stream_buffer.c.obj	843fa331240a263e
+1959	2867	7854334660315062	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/timers.c.obj	fef628a5573455e9
+1998	2874	7854334660703047	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/port.c.obj	81b6a69b23f93d10
+1664	2971	7854334657371860	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/app_startup.c.obj	5dc4abbf7e25af76
+1888	3026	7854334659609509	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/queue.c.obj	11c38170df1146a4
+2419	3244	7854334664883540	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/portable/xtensa/xtensa_overlay_os_hook.c.obj	433d0ac7dbd6b41c
+1949	3280	7854334660215058	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/FreeRTOS-Kernel/tasks.c.obj	b037c680ad66a2e3
+2743	3325	7854334668159397	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_cpu_intr.c.obj	574c81ea77955da8
+2757	3347	7854334668298017	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_memory_utils.c.obj	271ce9199e15df5
+2815	3421	7854334668776857	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cpu_region_protect.c.obj	921b58a6285f258e
+2672	3495	7854334667344847	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/cpu.c.obj	c2cfe743911a9521
+2516	3538	7854334665825902	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/esp_additions/idf_additions_event_groups.c.obj	8e1b824f15ea94c5
+2638	3666	7854334667038329	esp-idf/freertos/CMakeFiles/__idf_freertos.dir/esp_additions/idf_additions.c.obj	cbac67fc4225436f
+2875	3705	7854334669478612	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/hw_random.c.obj	36e589cc61a90b36
+173	3716	7854334642456407	esp-idf/cxx/CMakeFiles/__idf_cxx.dir/cxx_guards.cpp.obj	5d916ddf458f8bee
+2859	3865	7854334669324796	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_clk.c.obj	de650439c2074eb8
+3280	3893	7854334673530110	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/revision.c.obj	e5e1de1043c27270
+3422	3949	7854334674905819	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_gpio_reserve.c.obj	72eed7a44517fe3b
+2867	4013	7854334669394805	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/clk_ctrl_os.c.obj	b9a4073631291746
+3244	4100	7854334673172620	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/periph_ctrl.c.obj	fa4ba7a763cb7af7
+3026	4108	7854334670987401	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/mac_addr.c.obj	9d5ed1a077f90b9e
+2971	4145	7854334670438769	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/intr_alloc.c.obj	a145f173ecb7c552
+3538	4177	7854334676112103	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/io_mux.c.obj	23584e7de2e5400e
+3347	4289	7854334674200131	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/regi2c_ctrl.c.obj	92cbaa168df53c2e
+3495	4358	7854334675680969	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sar_tsens_ctrl.c.obj	5f8638f836482ee2
+3705	4431	7854334677776254	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/dma/esp_dma_utils.c.obj	20a2370d436f6f1a
+3666	4534	7854334677374321	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/esp_clk_tree.c.obj	60afcafee7a8bb0f
+4359	4707	7854334684310836	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_mspi.c.obj	f3a3965a2730f994
+3865	4714	7854334679383961	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/dma/gdma_link.c.obj	d9420359511cda98
+3717	4725	7854334677896347	esp-idf/cxx/libcxx.a	a9c25a6c9db71e01
+3949	4764	7854334680223946	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/clk_utils.c.obj	f3ed97b4cab36712
+4289	4840	7854334683620833	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_console.c.obj	eadebb9d5094bf2c
+3893	4942	7854334679653958	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/spi_bus_lock.c.obj	b8da555c93ee2080
+4108	4981	7854334681813940	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/adc_share_hw_ctrl.c.obj	fc7fa78042e06fd
+4013	5032	7854334680863948	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp_clk_tree_common.c.obj	6bd3b5e85cab99b
+4431	5050	7854334685040842	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_usb.c.obj	f525d1571c588388
+4725	5111	7854334687981958	esp-idf/pthread/libpthread.a	1acc7555d5fb1100
+4100	5177	7854334681733954	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/spi_share_hw_ctrl.c.obj	bc51d68dfaa5f7bf
+4145	5267	7854334682072716	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_modem.c.obj	ccc619f201baed85
+4764	5409	7854334688371940	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/mspi_timing_tuning/mspi_timing_tuning.c.obj	fda6d4fad6e43246
+4707	5459	7854334687793776	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_event.c.obj	f150ca1f4ac9cd8c
+4715	5473	7854334687871946	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/rtc_wdt.c.obj	e65a48ac6137111c
+5111	5593	7854334691836216	esp-idf/esp_libc/libesp_libc.a	5adb28a431e20fa5
+3326	5715	7854334673990095	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/rtc_module.c.obj	8bd4b2587da00c3f
+5050	5855	7854334691226228	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk_init.c.obj	1c207b9e959676c3
+4840	5936	7854334689104977	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_wake_stub.c.obj	b7177c270ab7a2c0
+5459	6023	7854334695318657	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/chip_info.c.obj	ea9006f6b4c7705c
+5177	6030	7854334692500088	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_init.c.obj	915af2cde71b50bf
+4942	6041	7854334690158122	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/esp_clock_output.c.obj	1993d6a96665cab8
+4534	6065	7854334686070845	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_gpio.c.obj	f7cefff3ef74a2fd
+4177	6151	7854334682379290	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/sleep_modes.c.obj	5c581d4486f6cb43
+4981	6187	7854334690540516	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/power_supply/brownout.c.obj	4df2262f4475519b
+5473	6283	7854334695458671	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/cache_sram_mmu.c.obj	86291cc63ed07d2c
+5936	6294	7854334700098271	esp-idf/soc/CMakeFiles/__idf_soc.dir/dport_access_common.c.obj	a6161f1fb07ebc58
+5268	6301	7854334693385977	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_sleep.c.obj	1fdaf86ef2d68aa3
+5855	6364	7854334699278275	esp-idf/soc/CMakeFiles/__idf_soc.dir/lldesc.c.obj	72beb0d4347bab9e
+5032	6410	7854334691056230	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_clk.c.obj	687778efcc2feaa0
+5715	6418	7854334697854027	esp-idf/freertos/libfreertos.a	b3c2c8043eb21335
+6065	6541	7854334701346496	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dport_access.c.obj	aea04d1a86680e7a
+6041	6548	7854334701141976	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/uart_periph.c.obj	46772095e2ff3c23
+6023	6564	7854334700961957	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/interrupts.c.obj	d0f47faac8f56090
+5409	6605	7854334694818664	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/rtc_time.c.obj	86cd23eba4886972
+6031	6649	7854334701031974	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/gpio_periph.c.obj	d79a61e32dd1c2c4
+5594	6671	7854334696668671	esp-idf/esp_hw_support/CMakeFiles/__idf_esp_hw_support.dir/port/esp32/sar_periph_ctrl.c.obj	47d359028b4e16ae
+6152	6691	7854334702127606	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/adc_periph.c.obj	31cf9d1344a6e6d9
+6188	6751	7854334702606051	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/spi_periph.c.obj	294a29845dfd874d
+6418	6764	7854334704917166	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/touch_sensor_periph.c.obj	ded41a97c33fa0e5
+6283	6777	7854334703565284	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/ledc_periph.c.obj	a695fca001555267
+6294	6792	7854334703665253	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rmt_periph.c.obj	afa976dd536f86cd
+6364	6815	7854334704367184	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/mpi_periph.c.obj	eac19053045ba435
+6301	6823	7854334703743897	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdm_periph.c.obj	248109f68ed1b15b
+6410	6976	7854334704827181	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdmmc_periph.c.obj	b89594f39bb314cf
+6549	6984	7854334706213933	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/dac_periph.c.obj	9b9ad2e86b33439e
+6650	7047	7854334707223938	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/power_supply_periph.c.obj	6a20afee954a0f65
+6541	7124	7854334706133918	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/twai_periph.c.obj	5b301161d5f9d6f5
+6565	7149	7854334706373929	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/rtc_io_periph.c.obj	3d856809004a32fa
+6605	7240	7854334706773917	esp-idf/soc/CMakeFiles/__idf_soc.dir/esp32/sdio_slave_periph.c.obj	71995762f0b8d8f4
+6823	7316	7854334708956108	esp-idf/heap/CMakeFiles/__idf_heap.dir/port/esp32/memory_layout.c.obj	7dfba387e52fe9a6
+6671	7398	7854334707433922	esp-idf/esp_hw_support/libesp_hw_support.a	5aff70678fb12bb0
+6691	7519	7854334707643927	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps_base.c.obj	e11d2da4e0c2a9ec
+6815	7621	7854334708878460	esp-idf/heap/CMakeFiles/__idf_heap.dir/port/memory_layout_utils.c.obj	7c3fe32d57c5f19f
+6764	7684	7854334708242208	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps_init.c.obj	64cb6c5609145c6a
+6777	7737	7854334708498462	esp-idf/heap/CMakeFiles/__idf_heap.dir/multi_heap.c.obj	cad37291a054c87c
+6977	7744	7854334710496091	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_timestamp.c.obj	3a0488ca7176bb00
+6751	7752	7854334708242208	esp-idf/heap/CMakeFiles/__idf_heap.dir/heap_caps.c.obj	34071704fb93f42a
+7124	7775	7854334711969519	esp-idf/log/CMakeFiles/__idf_log.dir/src/buffer/log_buffers.c.obj	5357d3757450d504
+6984	7788	7854334710566109	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_timestamp_common.c.obj	eb20f98b55ed18eb
+6792	7843	7854334708648454	esp-idf/heap/CMakeFiles/__idf_heap.dir/tlsf/tlsf.c.obj	7c44cc5c32299d95
+7240	7851	7854334713131599	esp-idf/log/CMakeFiles/__idf_log.dir/src/util.c.obj	b8f61834824bd0d1
+7316	7883	7854334713807855	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_format_text.c.obj	adf99788b7d8c75d
+7047	7945	7854334711206099	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_lock.c.obj	46644bcee4a68f89
+7149	7971	7854334712219297	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/util.c.obj	6198f5bf751d9a02
+7519	8027	7854334715912660	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_print.c.obj	f2b1acd5fcda1263
+7399	8089	7854334714715486	esp-idf/soc/libsoc.a	479ba2d066f8b8f
+7622	8225	7854334716944835	esp-idf/log/CMakeFiles/__idf_log.dir/src/log.c.obj	8560ba065819a378
+7737	8239	7854334718094836	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/log_level.c.obj	fca8cd6ad0b01763
+7789	8266	7854334718614850	esp-idf/hal/CMakeFiles/__idf_hal.dir/hal_utils.c.obj	97d6beca043b5ae4
+7684	8341	7854334717574834	esp-idf/log/CMakeFiles/__idf_log.dir/src/os/log_write.c.obj	bf84717d6aa55f28
+7843	8364	7854334719161388	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpu_hal.c.obj	4d68bbf373d4c4ba
+7752	8389	7854334718244825	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/linked_list/log_linked_list.c.obj	9d91edcff46a9dcb
+7775	8429	7854334718484850	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/cache/log_binary_heap.c.obj	f7eaa5c293ca6353
+7744	8458	7854334718174837	esp-idf/log/CMakeFiles/__idf_log.dir/src/log_level/tag_log_level/tag_log_level.c.obj	e191d92ded5e54e7
+7971	8490	7854334720441387	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/cache_hal_esp32.c.obj	22caa78b589a749e
+7883	8498	7854334719561386	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/efuse_hal.c.obj	70ae7764b441e9f0
+8089	8536	7854334721626627	esp-idf/heap/libheap.a	3e1ae384ff7f96d6
+8027	8564	7854334721001390	esp-idf/hal/CMakeFiles/__idf_hal.dir/color_hal.c.obj	70df549ec4e3ede4
+7945	8630	7854334720181394	esp-idf/hal/CMakeFiles/__idf_hal.dir/mmu_hal.c.obj	cdab0537f59fcde7
+7851	8638	7854334719241398	esp-idf/hal/CMakeFiles/__idf_hal.dir/efuse_hal.c.obj	b78654d57c245c85
+8266	8842	7854334723396618	esp-idf/hal/CMakeFiles/__idf_hal.dir/uart_hal_iram.c.obj	5fdd8ecd8a9e1811
+8341	9017	7854334724120871	esp-idf/hal/CMakeFiles/__idf_hal.dir/gpio_hal.c.obj	5b0d978091d9393d
+8389	9026	7854334724626620	esp-idf/hal/CMakeFiles/__idf_hal.dir/ledc_hal.c.obj	5625be781642a27c
+8240	9095	7854334723126633	esp-idf/hal/CMakeFiles/__idf_hal.dir/uart_hal.c.obj	9d05c99e7c18addc
+8364	9210	7854334724277279	esp-idf/hal/CMakeFiles/__idf_hal.dir/rtc_io_hal.c.obj	851822c99caf058d
+8536	9225	7854334726091281	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdmmc_hal.c.obj	a983e85aec3875ba
+8429	9235	7854334725026903	esp-idf/hal/CMakeFiles/__idf_hal.dir/ledc_hal_iram.c.obj	c01b46d80fd61548
+8498	9265	7854334725642848	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdm_hal.c.obj	5cfc86925b1ce368
+8225	9288	7854334722976607	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/clk_tree_hal.c.obj	c4bff57558f3805d
+8458	9320	7854334725316918	esp-idf/hal/CMakeFiles/__idf_hal.dir/rmt_hal.c.obj	a6f7a2eb87cd1f48
+8564	9432	7854334726371278	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_hal_common.c.obj	69e40e09dce45c1a
+9095	9517	7854334731682311	esp-idf/hal/CMakeFiles/__idf_hal.dir/brownout_hal.c.obj	508a59067a861408
+9026	9637	7854334730991388	esp-idf/hal/CMakeFiles/__idf_hal.dir/aes_hal.c.obj	255efdd4cd71fd4d
+8490	9647	7854334725636932	esp-idf/hal/CMakeFiles/__idf_hal.dir/twai_hal_v1.c.obj	ff1908a4d373e108
+8638	9654	7854334727111585	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_hal.c.obj	a2aee07f5ba1ee46
+8842	9681	7854334729150828	esp-idf/hal/CMakeFiles/__idf_hal.dir/mpi_hal.c.obj	84519030511ece25
+9017	9818	7854334730901390	esp-idf/hal/CMakeFiles/__idf_hal.dir/sha_hal.c.obj	422b87f698f3e559
+9265	10008	7854334733378500	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_slave_hal_iram.c.obj	ad1bb819c1dc1a8f
+9432	10015	7854334735048499	esp-idf/hal/CMakeFiles/__idf_hal.dir/touch_sensor_hal.c.obj	95500a9fedb4c69e
+9210	10023	7854334732828512	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_hal.c.obj	3dad5dbf6fb38fec
+9320	10046	7854334733928520	esp-idf/hal/CMakeFiles/__idf_hal.dir/esp32/touch_sensor_hal.c.obj	be3446c1ad6b38cf
+9517	10121	7854334735898508	esp-idf/hal/CMakeFiles/__idf_hal.dir/touch_sens_hal.c.obj	422c0d5a3de79e83
+9654	10207	7854334737275123	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/esp32/i2s_periph.c.obj	fbfc1cb4ceade935
+9681	10311	7854334737536844	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_sys.c.obj	6eaa9300da39c2bc
+9288	10319	7854334733608517	esp-idf/hal/CMakeFiles/__idf_hal.dir/sdio_slave_hal.c.obj	cf9096da117c1318
+9637	10326	7854334737108504	esp-idf/log/liblog.a	e8e5482e32c6a153
+9647	10345	7854334737198503	esp-idf/esp_hal_i2s/CMakeFiles/__idf_esp_hal_i2s.dir/i2s_hal.c.obj	c487f1a765ed96e
+10008	10405	7854334740811470	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_crc.c.obj	d2d141421c6a230
+9819	10419	7854334738911666	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_print.c.obj	bbe2b062d0f8f75f
+8630	10471	7854334727034289	esp-idf/hal/CMakeFiles/__idf_hal.dir/adc_oneshot_hal.c.obj	f737d2d9ae9b6015
+10207	10600	7854334742800433	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_longjmp.S.obj	578150ed3bb78724
+10046	10608	7854334741191463	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_efuse.c.obj	5371fba177b69608
+10016	10668	7854334740881482	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_serial_output.c.obj	2889168c50086f35
+10121	10801	7854334741941454	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_gpio.c.obj	cedbcf7f724e3c1c
+10023	10983	7854334740961472	esp-idf/esp_rom/CMakeFiles/__idf_esp_rom.dir/patches/esp_rom_spiflash.c.obj	47fb3a0e72f69020
+10319	11101	7854334743914723	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_err.c.obj	5ffaf3bec0234918
+10326	11275	7854334743992860	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/crosscore_int.c.obj	347e4744e510b089
+10405	11284	7854334744774748	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/freertos_hooks.c.obj	ae73b489233cf908
+10345	11308	7854334744096077	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_ipc.c.obj	e43b1dad717c66d6
+10419	11326	7854334744920623	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/int_wdt.c.obj	1f5dd67383cfa9e4
+10311	11433	7854334743844183	esp-idf/esp_common/CMakeFiles/__idf_esp_common.dir/src/esp_err_to_name.c.obj	95269f1339ba9779
+10600	11490	7854334746735527	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/esp_system.c.obj	aeb50a2c4e639f82
+9236	11498	7854334733088520	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_slave_hal.c.obj	930d992538bf7e6f
+10608	11512	7854334746815549	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/startup.c.obj	80ca648bf2df50b4
+10471	11519	7854334745441062	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/panic.c.obj	1ed598289f3af96a
+10984	11697	7854334750561488	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/stack_check.c.obj	5b90f34c9da01ffb
+10802	11720	7854334748745531	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/system_time.c.obj	6b96d5c0d52c1f1e
+10668	11729	7854334747405529	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/startup_funcs.c.obj	3172b948607a6e
+11101	11859	7854334751741498	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/ubsan.c.obj	9666fa4e7d138ba3
+11276	12150	7854334753481487	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/xt_wdt.c.obj	c1ed197e51449a1e
+11519	12172	7854334755922576	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_port.c.obj	152076bb95c3a39c
+11498	12212	7854334755710627	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/image_process.c.obj	626cb2459e6c9a4e
+9225	12246	7854334732978540	esp-idf/hal/CMakeFiles/__idf_hal.dir/spi_hal_iram.c.obj	5dcb2625db428b35
+11697	12288	7854334757683284	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_handler.S.obj	335e9052f2fda462
+11308	12299	7854334753811492	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/task_wdt/task_wdt_impl_timergroup.c.obj	185a69c7378c5e69
+11859	12406	7854334759324432	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/panic_handler_asm.S.obj	7b8df056b7f370b2
+11720	12415	7854334757930626	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/esp_ipc_isr_routines.S.obj	291e06e771f28f1d
+11284	12439	7854334753571497	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/task_wdt/task_wdt.c.obj	cac9bc04bb5543b0
+11433	12470	7854334755046747	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/panic_handler.c.obj	35b058b3cb503bba
+11512	12526	7854334755843122	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/esp_ipc_isr.c.obj	326be713fc9ab151
+11729	12586	7854334758020651	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/panic_arch.c.obj	3515473a401058b0
+11490	12647	7854334755629138	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/esp_system_chip.c.obj	37ac018401f71f81
+11326	12667	7854334753991504	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/cpu_start.c.obj	4fee9ec6e356b01e
+12172	12674	7854334762454768	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/expression_with_stack_asm.S.obj	179fcd0d35a23d9d
+12288	12845	7854334763597524	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_helpers_asm.S.obj	74712027914ee040
+12415	12915	7854334764852969	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/highint_hdl.S.obj	f12280fc03ea035
+12299	12940	7854334763723774	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_stubs.c.obj	2ec28e5de25eefa9
+12246	13020	7854334763194059	esp-idf/hal/libhal.a	50cfe3a0cf1937af
+12406	13146	7854334764789374	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/trax.c.obj	1c6e73a922b921ef
+12151	13154	7854334762150142	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/expression_with_stack.c.obj	5f0c35c65bf836d0
+12845	13189	7854334769170457	esp-idf/esp_hal_emac/CMakeFiles/__idf_esp_hal_emac.dir/esp32/emac_periph.c.obj	f370f0009f80c131
+12667	13275	7854334767396612	esp-idf/esp_hal_pcnt/CMakeFiles/__idf_esp_hal_pcnt.dir/esp32/pcnt_periph.c.obj	fc3091a8184e7137
+12212	13337	7854334762856824	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/arch/xtensa/debug_helpers.c.obj	17e29ca9c985ee1a
+12470	13373	7854334765432694	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/reset_reason.c.obj	d548adb5c1e7c082
+12586	13393	7854334766588771	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/cache_err_int.c.obj	89f74c5e1039be96
+12439	13442	7854334765122688	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/clk.c.obj	6f32cbcfd873cf40
+13021	13481	7854334770931075	esp-idf/esp_hal_i2s/libesp_hal_i2s.a	4fb0384d9df218c9
+12915	13528	7854334769879616	esp-idf/esp_hal_mcpwm/CMakeFiles/__idf_esp_hal_mcpwm.dir/mcpwm_hal.c.obj	4d6685aedf6c0eac
+12941	13547	7854334770040224	esp-idf/esp_hal_mcpwm/CMakeFiles/__idf_esp_hal_mcpwm.dir/esp32/mcpwm_periph.c.obj	90b96c87cbf08bc5
+13275	13733	7854334773481075	esp-idf/esp_hal_i2c/CMakeFiles/__idf_esp_hal_i2c.dir/esp32/i2c_periph.c.obj	764874c4903d84e9
+13189	13796	7854334772614489	esp-idf/esp_hal_i2c/CMakeFiles/__idf_esp_hal_i2c.dir/i2c_hal_iram.c.obj	9b4b5eaada8a91a8
+13147	13828	7854334772195084	esp-idf/esp_hal_lcd/CMakeFiles/__idf_esp_hal_lcd.dir/esp32/lcd_periph.c.obj	bc17187c0b73c6f2
+12647	13886	7854334767196608	esp-idf/esp_hal_pcnt/CMakeFiles/__idf_esp_hal_pcnt.dir/pcnt_hal.c.obj	4612bef2a84706f4
+13154	13906	7854334772274487	esp-idf/esp_hal_i2c/CMakeFiles/__idf_esp_hal_i2c.dir/i2c_hal.c.obj	69241e3a80332b93
+13337	13913	7854334774100391	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_brownout_hook.c.obj	f7ac0d417ee3559c
+13481	13953	7854334775512712	esp-idf/esp_rom/libesp_rom.a	bd138a2614d934c
+13442	14008	7854334775152035	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_issi.c.obj	dce2295543d44ff7
+12674	14115	7854334767476604	esp-idf/esp_hal_emac/CMakeFiles/__idf_esp_hal_emac.dir/emac_hal.c.obj	8f3ab5b2d0db41ec
+13547	14202	7854334776200626	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_gd.c.obj	c44c4998d7b3b4d2
+13373	14267	7854334774464114	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_drivers.c.obj	9ed2b94c377f7dc4
+12527	14351	7854334765994699	esp-idf/esp_system/CMakeFiles/__idf_esp_system.dir/port/soc/esp32/system_internal.c.obj	a4cab64b871f68f7
+13529	14359	7854334776029024	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_mxic.c.obj	85f195dbf0f5f4d3
+13953	14471	7854334780260610	esp-idf/esp_common/libesp_common.a	10ca8caf31a41c3b
+13797	14513	7854334778700624	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_boya.c.obj	d8f4b7f60112d974
+13393	14529	7854334774664113	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_generic.c.obj	de7067bc20ffc022
+13886	14542	7854334779590638	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_th.c.obj	f57e7799846739d4
+13733	14615	7854334778060634	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_winbond.c.obj	1f7a19d6737c2749
+13906	14868	7854334779790629	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/memspi_host_driver.c.obj	c21386fb9cd17f7c
+14008	14932	7854334780810616	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_mmap.c.obj	7c3538b5095c709c
+14202	14949	7854334782750645	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_wrap.c.obj	f5365b9e46598935
+13914	15005	7854334779860604	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/cache_utils.c.obj	99de96e68372a6ec
+14542	15095	7854334786150629	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/port/esp32/ext_mem_layout.c.obj	67d3cef0dddff4da
+14116	15189	7854334781890613	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/flash_ops.c.obj	71c303533908ad1
+14513	15197	7854334785860629	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_os_func_noos.c.obj	381aa4e08412edd7
+14471	15204	7854334785440624	esp-idf/esp_system/libesp_system.a	2f46853347d9fcdd
+14530	15363	7854334786020625	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_mmu_map.c.obj	554042ad66f49ed3
+13828	15371	7854334779010631	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_chip_mxic_opi.c.obj	42e800876aeae51d
+14933	15456	7854334790054773	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/cache_esp32.c.obj	649bfe65ac8ece96
+14949	15489	7854334790094779	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/heap_align_hw.c.obj	a0c1193e0f9e4fea
+14615	15597	7854334786882148	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_cache_msync.c.obj	9324b76954859116
+14267	15663	7854334783400608	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/esp_flash_api.c.obj	7ef441b200b308f6
+15204	15750	7854334792635710	esp-idf/esp_hal_pcnt/libesp_hal_pcnt.a	60f422c988c1291d
+15197	15759	7854334792635710	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_mem.c.obj	1dcefb2687fbc39a
+14869	15766	7854334789418199	esp-idf/esp_mm/CMakeFiles/__idf_esp_mm.dir/esp_cache_utils.c.obj	8fe3aa672c889717
+15095	15891	7854334791612525	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common_loader.c.obj	4539ea72e1843cbb
+15005	15942	7854334790782629	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_common.c.obj	184ef3f47f40c2ec
+15189	16025	7854334792626350	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_clock_init.c.obj	62fd2961cd088896
+14360	16067	7854334784330616	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/spi_flash_os_func_app.c.obj	8a967a93f4a2b33a
+15371	16075	7854334794435495	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_efuse.c.obj	da13d093fa40faba
+15364	16145	7854334794279192	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random.c.obj	6afedcd1efa13e17
+15750	16217	7854334798099008	esp-idf/esp_hal_emac/libesp_hal_emac.a	da23dcece82d6b72
+15489	16369	7854334795502265	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/secure_boot.c.obj	79fec4b3f98c45d2
+15597	16387	7854334796694218	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_random_esp32.c.obj	35d65a81048c9112
+15456	16416	7854334795296632	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_encrypt.c.obj	510b2cce587ce92d
+15663	16522	7854334797359744	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash.c.obj	c1e4da8d5f67200
+15942	16586	7854334800153006	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/flash_partitions.c.obj	5406e552a5465efe
+16145	16636	7854334802176027	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/esp32/mwdt_periph.c.obj	6ea4f3e3f7446444
+16217	16655	7854334802896021	esp-idf/esp_hal_mcpwm/libesp_hal_mcpwm.a	f73485f322090f83
+16075	16709	7854334801486025	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp32/secure_boot_secure_features.c.obj	e263434fe3d124d2
+16067	16801	7854334801406020	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_sha.c.obj	61b698e88dd764eb
+15767	16878	7854334798396331	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/bootloader_flash_config_esp32.c.obj	17761f59f93fd48c
+15759	16897	7854334798316327	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/bootloader_flash/src/flash_qio_mode.c.obj	e6dac558ba93e15e
+16416	16989	7854334804898814	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_reader.c.obj	c298edfd5f35df28
+16025	17037	7854334800976031	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/esp_image_format.c.obj	1ee439966467639a
+16369	17079	7854334804418810	esp-idf/esp_hal_wdt/CMakeFiles/__idf_esp_hal_wdt.dir/wdt_hal_iram.c.obj	1d18c0a103db9fd7
+15891	17134	7854334799613989	esp-idf/bootloader_support/CMakeFiles/__idf_bootloader_support.dir/src/bootloader_utility.c.obj	ee50393bff3ea997
+16655	17164	7854334807246764	esp-idf/esp_hal_lcd/libesp_hal_lcd.a	8a787bd0c56cb08c
+16387	17173	7854334804598818	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/debug.c.obj	734578647fc847e0
+16801	17383	7854334808736220	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cookie.c.obj	ede4d8f2a3dc9bc
+16636	17417	7854334807039971	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.obj	43d0f3537a3b4b0b
+16587	17511	7854334806592284	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cache.c.obj	91e0b6fec6260850
+16878	17592	7854334809506205	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_debug_helpers_generated.c.obj	b9f1d871343e935d
+16709	17635	7854334807820641	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_client.c.obj	679ceef771b8052c
+17164	17642	7854334812376222	esp-idf/esp_hal_i2c/libesp_hal_i2c.a	2496a2cd280a26c4
+17173	17650	7854334812466230	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_keys.c.obj	fc6584780fdbfb4f
+16989	17785	7854334810626211	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ticket.c.obj	9c74641a3d254440
+17418	17971	7854334814906226	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_client.c.obj	a6471683ff45b304
+17383	18008	7854334814556224	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.obj	fb571d59d157c0ad
+16897	18084	7854334809696214	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_msg.c.obj	57c52e7279381e1b
+14351	18116	7854334784240634	esp-idf/spi_flash/CMakeFiles/__idf_spi_flash.dir/esp_flash_spi_init.c.obj	9827937aba484242
+16522	18129	7854334805910873	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_trace.c.obj	42216573a6617520
+17512	18140	7854334815832170	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_generic.c.obj	960c2e18e8be2b16
+17079	18171	7854334811516240	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_client.c.obj	68be4e87ac103616
+17134	18277	7854334812076225	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_server.c.obj	9979ce16c9fa3811
+17592	18361	7854334816653536	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/mbedtls_debug.c.obj	8f750679266e0930
+17635	18389	7854334817073523	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/esp_platform_time.c.obj	d4041ca149eaee72
+17038	18615	7854334811106211	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls.c.obj	782523efb24db43e
+18171	18635	7854334822434953	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_csr.c.obj	ceec01adceb30eb7
+18140	18655	7854334822136315	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_crt.c.obj	244a469e06fa5a39
+18129	18670	7854334822018185	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write.c.obj	cd62b0313e6392a3
+18116	18755	7854334821842850	esp-idf/spi_flash/libspi_flash.a	1561491a4e3d387a
+17650	18766	7854334817233546	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509.c.obj	e6ec825206a63bcb
+18361	18824	7854334824290296	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aesni.c.obj	737b9504f073087c
+18390	18848	7854334824621027	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aesce.c.obj	ae02799c68a8c7e
+18277	19002	7854334823482773	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aes.c.obj	581a6eee2e92a071
+17971	19036	7854334820434598	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crl.c.obj	df01e3024c5b25e0
+18084	19071	7854334821565161	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_csr.c.obj	a125e39bfb946747
+17785	19138	7854334818578901	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_create.c.obj	f53a9ced471b1234
+17642	19221	7854334817153549	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/pkcs7.c.obj	f15a8c8af1982c7d
+18008	19355	7854334820814189	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crt.c.obj	5526c902575dba84
+18755	19418	7854334828281316	esp-idf/esp_mm/libesp_mm.a	32404f30ee6b40a3
+18670	19427	7854334827448257	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/base64.c.obj	1eac9d8e38a363c3
+18615	19458	7854334826838949	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/aria.c.obj	4eeb65fdac52a842
+19003	19512	7854334830755907	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_mod_raw.c.obj	5a8fa2029dbf6dfe
+18635	19597	7854334827078255	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/asn1parse.c.obj	c590e92bc78909a6
+19071	19627	7854334831445890	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/camellia.c.obj	a89e0f8544f6dcd6
+19036	19668	7854334831095906	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/block_cipher.c.obj	539831380ce2bc7e
+19418	19729	7854334834886256	esp-idf/bootloader_support/libbootloader_support.a	af1465d27912ec2a
+18766	19769	7854334828389867	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum.c.obj	8a1f989658c41f7a
+18655	19790	7854334827278258	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/asn1write.c.obj	df72e52b97020aed
+18824	19811	7854334828854377	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_core.c.obj	76a349e316718e91
+19355	19873	7854334834260513	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/chachapoly.c.obj	3ca65df7b421c439
+19221	19881	7854334832857358	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/chacha20.c.obj	8b8bfb75dc2d0021
+19138	19951	7854334832115915	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ccm.c.obj	8ffcf9fce4ddca28
+19512	20135	7854334835849497	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/constant_time.c.obj	c68547db2f39bc45
+19729	20256	7854334838000116	esp-idf/esp_hal_wdt/libesp_hal_wdt.a	cd52e8486ab208b6
+19668	20272	7854334837407962	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/des.c.obj	3c6c099d61983a9b
+19628	20375	7854334837001045	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ctr_drbg.c.obj	c7a451a7d2858142
+19427	20384	7854334834999510	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cipher.c.obj	3759d5a946014b00
+19873	20435	7854334839465075	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecjpake.c.obj	5cab5361d31d77b1
+19598	20443	7854334836707282	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cmac.c.obj	df8f7af80a52046e
+19790	20451	7854334838635042	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecdh.c.obj	f862a4adff45a834
+19458	20510	7854334835309505	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/cipher_wrap.c.obj	eb0b1ddab2cf1993
+19811	20562	7854334838835054	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecdsa.c.obj	844e1bdbf08457b0
+19769	20648	7854334838424444	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/dhm.c.obj	68fd7c97386b3592
+20135	20815	7854334842035085	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp_curves_new.c.obj	6ae0db606b4f7509
+19951	20857	7854334840242487	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp_curves.c.obj	3501d7d2faa58047
+20273	20927	7854334843459723	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/entropy.c.obj	52d1afdfbb34a13f
+20256	20943	7854334843289728	esp-idf/mbedtls/mbedtls/library/libmbedtls.a	a90176ebe6272211
+19881	21034	7854334839532487	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ecp.c.obj	513d789f745db4d
+20443	21087	7854334845159727	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/hkdf.c.obj	ee183366ba67cac9
+20375	21180	7854334844479740	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/entropy_poll.c.obj	416c8d35809211ce
+20510	21252	7854334845827776	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/lmots.c.obj	32f422362cb69b84
+20562	21273	7854334846352980	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/lms.c.obj	59ec9eeeaf816da7
+20451	21307	7854334845239740	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/hmac_drbg.c.obj	2be5f741cc369ad6
+20857	21387	7854334849302973	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/memory_buffer_alloc.c.obj	e12d5c44adf60a92
+20384	21436	7854334844569723	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/error.c.obj	8e4bddc1053d5046
+20815	21491	7854334848882987	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/md5.c.obj	c00def0fb3af992f
+20927	21541	7854334850002972	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/nist_kw.c.obj	a3e406087a53e354
+20648	21611	7854334847212972	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/md.c.obj	76cc8eeee2a842bd
+18848	21815	7854334829167279	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/bignum_mod.c.obj	ef46f8fe57444e06
+21087	21886	7854334851600448	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pem.c.obj	8fb0e4c2639f399f
+20943	21907	7854334850162980	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/oid.c.obj	7251bdd953ab0eb2
+20435	21975	7854334845079733	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/gcm.c.obj	33e28efcea43ff66
+21253	22070	7854334853256447	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk_ecc.c.obj	546e655efcaccd64
+21035	22078	7854334851072968	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/padlock.c.obj	272e24e21cfb300c
+21307	22140	7854334853796445	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkcs12.c.obj	74b8c809d2ea464a
+21180	22149	7854334852530453	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk.c.obj	6c7a1975617efc4a
+21611	22308	7854334856838458	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/platform_util.c.obj	f14ada71b9c3b0c2
+21387	22323	7854334854598448	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkcs5.c.obj	4dad31aa5c025556
+21491	22346	7854334855638469	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkwrite.c.obj	c1b1ef715599d970
+21436	22506	7854334855088445	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pkparse.c.obj	495a41f53426cf89
+21541	22562	7854334856138455	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/platform.c.obj	feaa24322bac17c0
+21815	22622	7854334858879955	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/poly1305.c.obj	4a6695651fa8a51a
+21274	22703	7854334853466452	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/pk_wrap.c.obj	77e9759ee72d136a
+21907	22942	7854334859801218	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_aead.c.obj	524b84de0c9b9c5b
+22149	22997	7854334862221454	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_ffdh.c.obj	4751e8a54f8393ae
+22070	23019	7854334861416071	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_client.c.obj	17673ac4cc5fb211
+21975	23072	7854334860481194	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_cipher.c.obj	1ffa7eb635d7977f
+22078	23080	7854334861482363	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_driver_wrappers_no_static.c.obj	7b9e8c6f726a7caa
+22141	23175	7854334862131467	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_ecp.c.obj	c9912d759c3c85ac
+22347	23252	7854334864193440	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_pake.c.obj	4118670b0acd3721
+22562	23264	7854334866351107	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_se.c.obj	80e59207343e8dc3
+22704	23326	7854334867761113	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_storage.c.obj	c55989064daf171c
+22308	23339	7854334863813425	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_hash.c.obj	a23ed5c13782b63a
+22323	23346	7854334863963428	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_mac.c.obj	9ac3446f16d15046
+22622	23562	7854334866951102	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_slot_management.c.obj	a3c06b670428bd1f
+22997	23717	7854334870699788	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_util.c.obj	c02357c0d99fa6e2
+22942	23726	7854334870145386	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_its_file.c.obj	6bd131d065dd4e8c
+23019	23780	7854334870810874	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/ripemd160.c.obj	c1fe38ee6ed3d19
+23080	23877	7854334871413312	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/rsa_alt_helpers.c.obj	34fa8ba597a7b547
+23347	24008	7854334874190654	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/timing.c.obj	97978e595b7ceb46
+22506	24053	7854334865793422	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto_rsa.c.obj	cc4e044a2ff62071
+23264	24061	7854334873375666	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha512.c.obj	9700afda345cced2
+23339	24069	7854334874120676	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/threading.c.obj	40fc1244d0af4fd2
+23175	24077	7854334872475664	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha1.c.obj	7c65292f2f869e51
+23252	24242	7854334873255665	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha256.c.obj	ef4e65ae5cecfaea
+23327	24252	7854334874000641	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/sha3.c.obj	7697703af2643df4
+23563	24334	7854334876356048	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/version.c.obj	ec2e2b8479e9489c
+23717	24417	7854334877898501	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/version_features.c.obj	716586bbfa823dba
+23072	24556	7854334871413312	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/rsa.c.obj	c154bedf27a5f8d6
+23727	24567	7854334877998519	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/esp_hardware.c.obj	9d4d6b11b42132e2
+23780	24589	7854334878524293	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/esp_mem.c.obj	3b33eff8c6be918e
+24008	24619	7854334880803229	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/aes/esp_aes_xts.c.obj	ea807fdce1957f84
+23877	24629	7854334879505110	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/esp_timing.c.obj	c1eabb829624fe38
+24054	24645	7854334881263236	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/aes/esp_aes_common.c.obj	9cf3298a39f36739
+24069	24822	7854334881420615	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/sha/esp_sha.c.obj	ea4a60843bf69518
+21886	24910	7854334859501022	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/psa_crypto.c.obj	2cd43da0a74a7869
+24253	24920	7854334883251847	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/bignum/bignum_alt.c.obj	e1478daa9c06562e
+24077	25017	7854334881500615	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/sha/parallel_engine/sha.c.obj	3597519dd170c540
+24061	25103	7854334881340522	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/aes/esp_aes.c.obj	e459957f725d97c5
+24334	25185	7854334884071866	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/sha/parallel_engine/esp_sha1.c.obj	282da2b37de5be0a
+24619	25189	7854334886919349	esp-idf/mbedtls/mbedtls/library/libmbedx509.a	139a24771d5d4e5e
+24589	25213	7854334886516337	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/md/esp_md.c.obj	5b6c50c137fbf8b9
+25017	25267	7854334893273150	bootloader-prefix/src/bootloader-stamp/bootloader-mkdir	649d5d4b6b33fff1
+25017	25267	7854334893273150	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir	649d5d4b6b33fff1
+24645	25277	7854334887179770	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/CMakeFiles/p256m.dir/p256-m/p256-m.c.obj	534f73587a1c51bb
+24567	25321	7854334886359956	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/aes/esp_aes_gcm.c.obj	30fdbe64f123d088
+24911	25353	7854334889840385	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/x25519.c.obj	ed8038edddb5f50f
+24556	25353	7854334886209852	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/sha/parallel_engine/esp_sha512.c.obj	5915c8c70fe9e883
+24920	25360	7854334889930367	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/Hacl_Curve25519_joined.c.obj	f8066587bab97683
+25268	25360	7854334894147757	bootloader-prefix/src/bootloader-stamp/bootloader-download	2963c16d45aaea05
+25268	25360	7854334894147757	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-download	2963c16d45aaea05
+24417	25370	7854334884794827	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/sha/parallel_engine/esp_sha256.c.obj	c08b54a064d67767
+24629	25377	7854334887019369	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/CMakeFiles/p256m.dir/p256-m_driver_entrypoints.c.obj	6bc14d15dba879da
+25361	25419	7854334894855568	bootloader-prefix/src/bootloader-stamp/bootloader-update	a1e10c76ea08e1ff
+25361	25419	7854334894855568	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-update	a1e10c76ea08e1ff
+24822	25443	7854334888857314	esp-idf/mbedtls/mbedtls/3rdparty/everest/CMakeFiles/everest.dir/library/everest.c.obj	3bf833889fd38119
+24242	25449	7854334883151867	esp-idf/mbedtls/mbedtls/library/CMakeFiles/mbedcrypto.dir/C_/Users/Francisco_Barbosa/esp/master/esp-idf/components/mbedtls/port/bignum/esp_bignum.c.obj	f710d975c5d5dc88
+25419	25475	7854334895417159	bootloader-prefix/src/bootloader-stamp/bootloader-patch	235deae895b3765
+25419	25475	7854334895417159	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch	235deae895b3765
+25449	25753	7854334895216343	esp-idf/mbedtls/mbedtls/library/libmbedcrypto.a	d3376285f7196087
+25754	25823	7854334898263286	esp-idf/mbedtls/mbedtls/3rdparty/p256-m/libp256m.a	7cdecf1bc1eaab22
+25823	25899	7854334898965651	esp-idf/mbedtls/mbedtls/3rdparty/everest/libeverest.a	af4c694a651122c7
+25899	26481	7854334905391447	esp-idf/mbedtls/x509_crt_bundle	81b330688808cac3
+25899	26481	7854334905391447	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/mbedtls/x509_crt_bundle	81b330688808cac3
+26482	26689	7854334907552009	x509_crt_bundle.S	d3c4bfe0b3a62290
+26482	26689	7854334907552009	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/x509_crt_bundle.S	d3c4bfe0b3a62290
+26694	27112	7854334907668488	esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/__/__/x509_crt_bundle.S.obj	1c08617785077c76
+26746	27249	7854334908185545	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_lock.c.obj	1bd2b9217b787f9b
+26724	27290	7854334907970923	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/gpio_glitch_filter_ops.c.obj	6ee91c568c1b5457
+26752	27297	7854334908255539	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/esp_crypto_periph_clk.c.obj	bbc71e4fdd88fa98
+26739	27334	7854334908108925	esp-idf/esp_security/CMakeFiles/__idf_esp_security.dir/src/init.c.obj	557c34f95e7ea9c4
+26705	27342	7854334907760775	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_trace.c.obj	cf35c4bde8cc1ef7
+26766	27458	7854334908386688	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_init.c.obj	7c4093781d3c4b8
+26689	27621	7854334907621473	esp-idf/mbedtls/CMakeFiles/__idf_mbedtls.dir/esp_crt_bundle/esp_crt_bundle.c.obj	98f04e94dfbc15f9
+26731	27673	7854334908035299	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/rtc_io.c.obj	115c2f685fa440bf
+26759	27731	7854334908318589	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer.c.obj	6515c5f43d98c9ea
+26700	27787	7854334907728068	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_locks.c.obj	5b9caf8d6d371267
+27112	27846	7854334911854240	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/ets_timer_legacy.c.obj	68c96f793b6720fe
+27342	27943	7854334914149681	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/esp32/timer_periph.c.obj	29941f2eb29e3696
+27290	27954	7854334913530906	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_impl_common.c.obj	dc2f2411bc3cf79b
+27250	27991	7854334913218449	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/system_time.c.obj	f0ac8925a05e32cb
+27458	27999	7854334915308904	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_table.c.obj	5d0a4717d5ad2a05
+27334	28007	7854334914069683	esp-idf/esp_hal_timg/CMakeFiles/__idf_esp_hal_timg.dir/timer_hal.c.obj	992ee24aa58407d7
+27621	28140	7854334916912169	esp-idf/mbedtls/libmbedtls.a	2b63e5c3c1ce8177
+26711	28152	7854334907830946	esp-idf/esp_pm/CMakeFiles/__idf_esp_pm.dir/pm_impl.c.obj	6a91ef26a1d8ed80
+27297	28258	7854334913708342	esp-idf/esp_timer/CMakeFiles/__idf_esp_timer.dir/src/esp_timer_impl_lac.c.obj	d8f9759be9da9e4a
+27674	28362	7854334917463679	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_fields.c.obj	2f940fe460aa542c
+27731	28414	7854334918037010	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/esp32/esp_efuse_utility.c.obj	754f4e92690d304a
+28152	28520	7854334922185042	esp-idf/esp_pm/libesp_pm.a	678dd435b218c17d
+27846	28558	7854334919188231	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_fields.c.obj	ece3d30c686e955e
+27954	28650	7854334920267540	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj	e2bbd1b101babab
+27943	28707	7854334920041603	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_utility.c.obj	63e16962067a283a
+27999	28783	7854334920717519	esp-idf/esp_partition/CMakeFiles/__idf_esp_partition.dir/partition.c.obj	d6c88e11a490525c
+27991	28792	7854334920637534	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_startup.c.obj	fc762ff45d0598ac
+28007	28799	7854334920797512	esp-idf/esp_partition/CMakeFiles/__idf_esp_partition.dir/partition_target.c.obj	f6e6017709d18027
+28258	28807	7854334923305376	esp-idf/esp_bootloader_format/CMakeFiles/__idf_esp_bootloader_format.dir/esp_bootloader_desc.c.obj	b65cbed93bfb6d14
+27787	28916	7854334918567806	esp-idf/efuse/CMakeFiles/__idf_efuse.dir/src/esp_efuse_api.c.obj	dc33be387075aee1
+28558	29062	7854334926279927	esp-idf/esp_hal_mspi/CMakeFiles/__idf_esp_hal_mspi.dir/spi_flash_encrypt_hal_iram.c.obj	d4175e6bdb2dba25
+28707	29141	7854334927800876	esp-idf/esp_stdio/CMakeFiles/__idf_esp_stdio.dir/stdio_simple.c.obj	7f2c7b3b1b134400
+28362	29149	7854334924351533	esp-idf/esp_app_format/CMakeFiles/__idf_esp_app_format.dir/esp_app_desc.c.obj	39ed97e1fa25cf8a
+28807	29183	7854334928798566	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_context.S.obj	480ad7324c671fff
+28414	29209	7854334924872346	esp-idf/esp_hal_mspi/CMakeFiles/__idf_esp_hal_mspi.dir/spi_flash_hal.c.obj	e56be01a7ce6114
+28792	29226	7854334928648571	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/eri.c.obj	7509dbc3b2c6a2e0
+28916	29261	7854334929888564	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_intr_asm.S.obj	dcb132f7d1bcdeaf
+28799	29266	7854334928728558	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xt_trax.c.obj	6383a558bbe21646
+28650	29293	7854334927178456	esp-idf/esp_stdio/CMakeFiles/__idf_esp_stdio.dir/stdio_vfs.c.obj	48188f337d21b76b
+28520	29296	7854334925897749	esp-idf/esp_hal_mspi/CMakeFiles/__idf_esp_hal_mspi.dir/spi_flash_hal_iram.c.obj	94b340da531f8564
+28783	29343	7854334928539282	esp-idf/esp_stdio/CMakeFiles/__idf_esp_stdio.dir/stdio_syscalls_simple.c.obj	dde43f79c3a7663a
+29141	29417	7854334932115419	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_vectors.S.obj	61d4974b6af42449
+29062	29541	7854334931356343	esp-idf/xtensa/CMakeFiles/__idf_xtensa.dir/xtensa_intr.c.obj	a905ee3ce3e6b075
+28140	29574	7854334922028786	esp-idf/app_update/CMakeFiles/__idf_app_update.dir/esp_ota_ops.c.obj	3457e57def909a03
+29149	29604	7854334932115419	esp-idf/main/CMakeFiles/__idf_main.dir/hello_world_main.c.obj	d00ba03f196aad15
+26717	29777	7854334907900226	esp-idf/esp_driver_gpio/CMakeFiles/__idf_esp_driver_gpio.dir/src/gpio.c.obj	9d5035d71d183eea
+29777	29857	7854334938391347	esp-idf/esp_driver_gpio/libesp_driver_gpio.a	f3e89c95b82a2a43
+29857	29932	7854334939258174	esp-idf/esp_security/libesp_security.a	b4ef2b977f55b452
+29932	30010	7854334939968329	esp-idf/esp_timer/libesp_timer.a	c51444d22d9decb7
+30010	30083	7854334940717353	esp-idf/esp_hal_timg/libesp_hal_timg.a	fea09f60632558be
+30083	30169	7854334941560106	esp-idf/efuse/libefuse.a	c730f40271f4dda4
+30169	30248	7854334942401881	esp-idf/esp_partition/libesp_partition.a	6dc990b8922a657
+30248	30323	7854334943204692	esp-idf/app_update/libapp_update.a	1119e6cb0ce8cf99
+30323	30394	7854334943929792	esp-idf/esp_bootloader_format/libesp_bootloader_format.a	8f33df04d9184b94
+30394	30465	7854334944605802	esp-idf/esp_app_format/libesp_app_format.a	75836bb2237b812
+30465	30542	7854334945341873	esp-idf/esp_hal_mspi/libesp_hal_mspi.a	b70321fcbb5c1e3
+30542	30613	7854334946082279	esp-idf/esp_stdio/libesp_stdio.a	9b0d772d5e792c61
+30613	30692	7854334946857703	esp-idf/xtensa/libxtensa.a	201687ad283e6824
+30692	30759	7854334947522344	esp-idf/main/libmain.a	236a272b0b9a7c13
+25475	36012	7854335000668652	bootloader-prefix/src/bootloader-stamp/bootloader-configure	4dd54915eb3c29dc
+25475	36012	7854335000668652	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure	4dd54915eb3c29dc
+30759	39533	7854335035616889	esp-idf/esp_system/ld/sections.ld	c669d7577b8ab648
+30759	39533	7854335035616889	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/ld/sections.ld	c669d7577b8ab648
+39533	39678	7854335035979856	CMakeFiles/project-name.elf.dir/project_elf_src_esp32.c.obj	2135ae3ad1ba25b2
+36012	40489	7854335000852312	bootloader-prefix/src/bootloader-stamp/bootloader-build	f2c32b24f25885ab
+36012	40489	7854335000852312	bootloader/bootloader.elf	f2c32b24f25885ab
+36012	40489	7854335000852312	bootloader/bootloader.bin	f2c32b24f25885ab
+36012	40489	7854335000852312	bootloader/bootloader.map	f2c32b24f25885ab
+36012	40489	7854335000852312	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	f2c32b24f25885ab
+36012	40489	7854335000852312	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.elf	f2c32b24f25885ab
+36012	40489	7854335000852312	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.bin	f2c32b24f25885ab
+36012	40489	7854335000852312	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.map	f2c32b24f25885ab
+40489	40528	7854335045578328	bootloader-prefix/src/bootloader-stamp/bootloader-install	bc160ad1e5a47495
+40489	40528	7854335045578328	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	bc160ad1e5a47495
+39678	40648	7854335037380037	project-name.elf	38b8960ba7a966a
+40529	40670	7854335047304080	CMakeFiles/bootloader-complete	148fbc3b9a5c0e3e
+40529	40670	7854335047304080	bootloader-prefix/src/bootloader-stamp/bootloader-done	148fbc3b9a5c0e3e
+40529	40670	7854335047304080	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/CMakeFiles/bootloader-complete	148fbc3b9a5c0e3e
+40529	40670	7854335047304080	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	148fbc3b9a5c0e3e
+40649	40874	7854335049422258	.bin_timestamp	8639d3c17ee97c07
+40649	40874	7854335049422258	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/.bin_timestamp	8639d3c17ee97c07
+40874	40964	7854335049472263	CMakeFiles/app_check_size	646bf5e1e1f4536a
+40874	40964	7854335049472263	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/CMakeFiles/app_check_size	646bf5e1e1f4536a
+64	132	7854335158230604	CMakeFiles/app_check_size	646bf5e1e1f4536a
+64	132	7854335158230604	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/CMakeFiles/app_check_size	646bf5e1e1f4536a
+58	192	7854335158230604	bootloader-prefix/src/bootloader-stamp/bootloader-build	f2c32b24f25885ab
+58	192	7854335158230604	bootloader/bootloader.elf	f2c32b24f25885ab
+58	192	7854335158230604	bootloader/bootloader.bin	f2c32b24f25885ab
+58	192	7854335158230604	bootloader/bootloader.map	f2c32b24f25885ab
+58	192	7854335158230604	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-build	f2c32b24f25885ab
+58	192	7854335158230604	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.elf	f2c32b24f25885ab
+58	192	7854335158230604	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.bin	f2c32b24f25885ab
+58	192	7854335158230604	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader/bootloader.map	f2c32b24f25885ab
+192	216	7854335159580544	bootloader-prefix/src/bootloader-stamp/bootloader-install	bc160ad1e5a47495
+192	216	7854335159580544	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-install	bc160ad1e5a47495
+216	272	7854335160344600	CMakeFiles/bootloader-complete	148fbc3b9a5c0e3e
+216	272	7854335160344600	bootloader-prefix/src/bootloader-stamp/bootloader-done	148fbc3b9a5c0e3e
+216	272	7854335160344600	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/CMakeFiles/bootloader-complete	148fbc3b9a5c0e3e
+216	272	7854335160344600	C:/Users/Francisco Barbosa/workspace/SmartGarden/build/bootloader-prefix/src/bootloader-stamp/bootloader-done	148fbc3b9a5c0e3e
+272	4957	7854335160385349	CMakeFiles/flash.util	5b768e205eb069ab

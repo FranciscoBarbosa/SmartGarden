@@ -1,0 +1,56 @@
+Command: cmake -G Ninja -B C:\Users\Francisco Barbosa\workspace\SmartGarden\build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\.espressif\python_env\idf6.1_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DIDF_TARGET=esp32 -DCCACHE_ENABLE=True C:\Users\Francisco Barbosa\workspace\SmartGarden
+-- Existing sdkconfig 'C:/Users/Francisco Barbosa/workspace/SmartGarden/sdkconfig' renamed to 'C:/Users/Francisco Barbosa/workspace/SmartGarden/sdkconfig.old'.
+-- Found Git: C:/.espressif/tools/idf-git/2.39.2/cmd/git.exe (found version "2.39.2.windows.1")
+-- Component directory C:/Users/Francisco Barbosa/esp/master/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - ON
+-- ccache will be used for faster recompilation
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250929/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250929/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20250929/xtensa-esp-elf/bin/xtensa-esp32-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- Project sdkconfig file C:/Users/Francisco Barbosa/workspace/SmartGarden/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "project-name" version: 1
+-- Found Python3: C:/.espressif/python_env/idf6.1_py3.11_env/Scripts/python.exe (found version "3.11.2") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+--   -> Preprocessing .in script: C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Preprocessing .in script: C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Applying ldgen processing: C:/Users/Francisco Barbosa/workspace/SmartGarden/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-reent-funcs.ld
+-- Adding linker script C:/Users/Francisco Barbosa/esp/master/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Components: app_update bootloader bootloader_support cxx efuse esp_app_format esp_blockdev esp_bootloader_format esp_common esp_driver_gpio esp_hal_dma esp_hal_emac esp_hal_i2c esp_hal_i2s esp_hal_jpeg esp_hal_lcd esp_hal_mcpwm esp_hal_mspi esp_hal_pcnt esp_hal_timg esp_hal_usb esp_hal_wdt esp_hw_support esp_libc esp_mm esp_partition esp_pm esp_rom esp_security esp_stdio esp_system esp_timer esp_usb_cdc_rom_console esptool_py freertos hal heap log main mbedtls partition_table pthread soc spi_flash xtensa
+-- Component paths: C:/Users/Francisco Barbosa/esp/master/esp-idf/components/app_update C:/Users/Francisco Barbosa/esp/master/esp-idf/components/bootloader C:/Users/Francisco Barbosa/esp/master/esp-idf/components/bootloader_support C:/Users/Francisco Barbosa/esp/master/esp-idf/components/cxx C:/Users/Francisco Barbosa/esp/master/esp-idf/components/efuse C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_app_format C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_blockdev C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_bootloader_format C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_common C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_driver_gpio C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_dma C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_emac C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_i2c C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_i2s C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_jpeg C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_lcd C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_mcpwm C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_mspi C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_pcnt C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_timg C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_usb C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hal_wdt C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_hw_support C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_libc C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_mm C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_partition C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_pm C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_rom C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_security C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_stdio C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_system C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_timer C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esp_usb_cdc_rom_console C:/Users/Francisco Barbosa/esp/master/esp-idf/components/esptool_py C:/Users/Francisco Barbosa/esp/master/esp-idf/components/freertos C:/Users/Francisco Barbosa/esp/master/esp-idf/components/hal C:/Users/Francisco Barbosa/esp/master/esp-idf/components/heap C:/Users/Francisco Barbosa/esp/master/esp-idf/components/log C:/Users/Francisco Barbosa/workspace/SmartGarden/main C:/Users/Francisco Barbosa/esp/master/esp-idf/components/mbedtls C:/Users/Francisco Barbosa/esp/master/esp-idf/components/partition_table C:/Users/Francisco Barbosa/esp/master/esp-idf/components/pthread C:/Users/Francisco Barbosa/esp/master/esp-idf/components/soc C:/Users/Francisco Barbosa/esp/master/esp-idf/components/spi_flash C:/Users/Francisco Barbosa/esp/master/esp-idf/components/xtensa
+-- Configuring done (8.9s)
+-- Generating done (0.6s)
+-- Build files have been written to: C:/Users/Francisco Barbosa/workspace/SmartGarden/build
